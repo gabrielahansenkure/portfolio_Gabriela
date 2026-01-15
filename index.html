@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriela Troest Hansen | Portafolio</title>
+    
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/intro.css">
+    <link rel="stylesheet" href="css/portafolio.css">    
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <a href="#about">Gabriela Troest Hansen Kure</a>
+        </div>
+        <div class="navegacion">
+            <a href="#about">Sobre mí</a>
+            <a href="#portfolio">Portafolio</a>
+            <a href="#contact">Contacto</a>
+        </div>
+    </nav>
+
+    <section class="intro" id="about">
+
+        <div class="intro-text">
+            <h1>Hola, Soy Gabriela</h1>
+            <h2>Diseño Industrial y de Producto</h2>
+            <p>
+                Me interesa crear objetos y entornos que sean funcionales, estéticamente cuidados y coherentes en su concepto. Disfruto del proceso completo de diseño: desde la investigación y generación de ideas hasta la selección de materiales, la composición visual y el desarrollo técnico.
+            
+                Tengo experiencia trabajando con herramientas como Adobe Creative Suite, Rhino y KeyShot, y me interesa seguir creciendo en proyectos donde se conecten el diseño de espacios, la materialidad y la narrativa visual. Me considero una persona proactiva, resolutiva y con atención al detalle, con muchas ganas de aprender dentro de un equipo creativo y dinámico.
+            </p>
+            <a href="#portfolio"><button class="boton">Ver Proyectos</button></a>
+        </div>
+
+        <div class="intro-image-container">
+            <img src="img/GTK.jpg" alt="Gabriela Troesthansen">
+        </div>
+    </section>
+
+    <section class="skills-section">
+        <h1>Habilidades</h1>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3>Diseño y Prototipado</h3>
+                <ul>
+                    <li>Bocetado a mano y digital</li>
+                    <li>Prototipado (madera, cartón, textiles)</li>
+                    <li>UX básico (experiencia de usuario)</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Modelado y visualización</h3>
+                <ul>
+                    <li>Rhino</li>
+                    <li>Autodesk Inventor</li>
+                    <li>KeyShot</li>
+                    <li>Adobe Photoshop</li>                    
+                    <li>Illustrator</li>
+                    <li>AutoCAD</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Comunicación Visual</h3>
+                <ul>
+                    <li>Adobe Photoshop & Illustrator</li>
+                    <li>InDesign</li>
+                    <li>Identidad visual</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Otras habilidades</h3>
+                <ul>
+                    <li>Trabajo en equipo</li>
+                    <li>Resolución creativa</li>
+                    <li>Adaptabilidad y disposición a aprender</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <h2 class="section-title">Prototipos</h2>
+        <div class="grid" id="project-grid">
+            </div>
+    </section>
+
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <div class="modal-img">
+                <img id="m-img" src="" alt="Imagen de Referencia">
+            </div>
+            <div class="modal-text">
+                <span class="card-cat" id="m-cat">Categoría</span>
+                <h2 id="m-title" style="margin-bottom: 1rem;">Título</h2>
+                <p id="m-desc" style="color: #666; margin-bottom: 1.5rem;">Descripción</p>
+                <ul id="m-tags" style="font-size: 0.85rem; color: #888;"></ul>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact">
+    <p>Gabriela Troest Hansen Kure | Contacto</p>
+    <div class="links-contacto">    
+        
+        <a class="link-contacto" href="https://www.linkedin.com/in/gabrielahansenk" target="_blank" rel="noopener">
+            LinkedIn Gabriela Hansen
+        </a>            
+        <a class="link-contacto" href="mailto:gabyhansen01@gmail.com">gabyhansen01@gmail.com</a>
+    </div>
+    <p>Diseño Industrial y de Producto</p>        
+    </footer>
+
+    <script src="js/portafolio.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
